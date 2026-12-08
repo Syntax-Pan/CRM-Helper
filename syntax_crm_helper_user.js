@@ -1,13 +1,13 @@
 // ==UserScript==
 // @name         SYNTAX CRM Helper (布局 + Daily Code + 工单提取)
 // @namespace    https://syntaxprinting.com.cn/
-// @version      2.0.0
+// @version      1.0.0
 // @description  集成「首页 / Call列表」实时 HP Daily Code（点击刷新复制）、多套屏幕列布局配置，以及工单详情页/弹窗一键提取复制 Copy Info 功能。
 // @author       Pan Zongqi
 // @match        https://syntaxprinting.com.cn/*
 // @grant        none
-// @updateURL    
-// @downloadURL  
+// @updateURL    https://raw.githubusercontent.com/Syntax-Pan/CRM-Helper/refs/heads/main/syntax_crm_helper_user.js
+// @downloadURL  https://raw.githubusercontent.com/Syntax-Pan/CRM-Helper/refs/heads/main/syntax_crm_helper_user.js
 // @run-at       document-idle
 // ==/UserScript==
 
