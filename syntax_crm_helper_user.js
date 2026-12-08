@@ -6,6 +6,8 @@
 // @author       Pan Zongqi
 // @match        https://syntaxprinting.com.cn/*
 // @grant        none
+// @updateURL    
+// @downloadURL  
 // @run-at       document-idle
 // ==/UserScript==
 
